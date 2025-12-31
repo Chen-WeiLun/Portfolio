@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+
+<form action="/register" method="post">
+    <div class="mb-4">
+        <h1 class="text-3xl font-bold mb-6">Register</h1>
+    </div>
+    <div class="mb-4">
+        <input class="border border-gray-300 rounded px-4 py-2 w-full" name="username" placeholder="username" type="text" autofocus autocomplete="off">
+    </div>
+    <div class="mb-4">
+        <input class="border border-gray-300 rounded px-4 py-2 w-full" name="password" placeholder="password" type="password">
+    </div>
+    <div class="mb-4">
+        <input class="border border-gray-300 rounded px-4 py-2 w-full" name="confirmation" placeholder="confirm password" type="password">
+    </div>
+    <button class="btn-primary rounded px-4 py-2" type="submit">Register</button>
+</form>
+
+{% endblock %}

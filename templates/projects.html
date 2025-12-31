@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}Projects{% endblock %}
+
+{% block content %}
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {% for project in projects %}
+            <a href="/project/{{ project.slug }}" class="border rounded-lg p-4 shadow hover:shadow-lg">
+                <img src="{{ project.icon }}" class="w-full h-48 object-cover rounded-md mb-4" alt="Icon image for {{ project.title }}">
+                <h3 class="text-lg font-semibold">
+                    {{ project.title }}
+                </h3>
+                <p class="text-sm text-gray-500">
+                    {{ project.year }}
+                    {% if project.is_favorite %}❤️{% else %}🤍{% endif %}
+                </p>
+            </a>
+        {% endfor %}
+    </section>
+
+{% endblock %}

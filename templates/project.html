@@ -1,0 +1,34 @@
+{% extends "layout.html" %}
+
+{% block title %}{{ project.title }}{% endblock %}
+
+{% block content %}
+
+    <h1 class="text-3xl font-bold mb-2">{{ project.title }}</h1>
+    <h2 class="text-lg text-gray-500 italic mb-4">{{ project.subtitle }}</h2>
+    <p class="text-gray-500">{{ project.year }}</p>
+    <form action="{% if is_favorite %}/unfavorite/{{ project.slug }}{% else %}/favorite/{{ project.slug }}{% endif %}" method="post">
+        <button type="submit" class="text-2xl mb-6">
+            {% if is_favorite %}❤️{% else %}🤍{% endif %}
+        </button>
+    </form>
+    <div class="flex space-x-4 justify-start mb-6 border border-gray-300 rounded p-4">
+        <div class="w-1/3 min-h-[40vh] max-h-[50vh] max-w-[20vw] overflow-hidden" alt="Cover image for {{ project.title }}">
+            <img src="{{ project.cover }}" alt="Cover image for {{ project.title }}" class="object-cover h-full">
+        </div>
+        <div class="w-2/3 flex flex-col justify-center">
+            <p class="text-md font-bold mb-4 px-6">{{ project.question }}</p>
+            <p class="text-md italic leading-relaxed px-6">{{ project.description }}</p>
+        </div>
+    </div>
+    {% if project.extra_images %}
+        <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+            {% for image in project.extra_images %}
+                <div class="w-full h-full overflow-hidden rounded-lg">
+                    <img src="{{ image }}" alt="Additional image for {{ project.title }}" class="object-cover h-full w-full">
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+{% endblock %}

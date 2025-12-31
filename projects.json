@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "wowness-index",
+    "title": "Wowness Difference Index",
+    "subtitle": "The Feeling-Space Relation",
+    "year": 2022,
+    "icon": "/static/images/wowness/icon.png",
+    "cover": "/static/images/wowness/cover.png",
+    "extra_images": [
+      "/static/images/wowness/image1.png",
+      "/static/images/wowness/image2.png",
+      "/static/images/wowness/image3.png"
+    ],
+    "question": "How can we design with true understanding?",
+    "description": "In design, intuitive or comprehensive judgments are often guided by accumulated experience and personal insight. Factors such as sensory perceptions, anticipated activities, and potential impacts on surrounding developments are challenging to evaluate precisely. While some may appreciate these uncertainties, they often result in less satisfactory designs and more time spent comparing options. This work introduces a method for integrating spatial sensory experience data into the design process, addressing these challenges and improving design outcomes."
+  },
+  {
+    "slug": "this-is-how-yilan-looks",
+    "title": "This is How Yilan Looks",
+    "subtitle": "Living Experience as a Presentation of Locality",
+    "year": 2023,
+    "icon": "/static/images/yilan/icon.png",
+    "cover": "/static/images/yilan/cover.png",
+    "extra_images": [
+      "/static/images/yilan/image1.png",
+      "/static/images/yilan/image2.png",
+      "/static/images/yilan/image3.png",
+      "/static/images/yilan/image4.png"
+    ],
+    "question": "How can urban public facilities reach their full potential?",
+    "description": "Urbanization heightens awareness of limited spatial resources, prompting centralized building functions and inevitable spatial enclosure. Intercity transportation facilities exemplify these changes, connecting urban and rural lifestyles while maintaining strong urban architectural identities. However, urban-rural resource constraints often delay envisioned developments, leaving urban-like stations isolated in rural environments — a contradictory spatial condition. This design aims to make the station a place that fosters a shared urban identity. By re-planning future developments and emphasizing the station’s spatial experience to reflect changing landscapes, it showcases Yilan’s unique qualities and welcoming atmosphere."
+  },
+  {
+    "slug": "encircling-wall-vessel",
+    "title": "Encircling Wall Vessel",
+    "subtitle": "Contact Zone . Embodied Resilience",
+    "year": 2019,
+    "icon": "/static/images/encircling/icon.png",
+    "cover": "/static/images/encircling/cover.png",
+    "extra_images": [
+      "/static/images/encircling/image1.png",
+      "/static/images/encircling/image2.png"
+    ],
+    "question": "What role can architecture play in geopolitics?",
+    "description": "The Encircling Wall Vessel project investigates the relationship between architectural forms and their surrounding environments. By designing a vessel that encircles a wall, we explore concepts of enclosure, openness, and the interplay between interior and exterior spaces. This project combines principles of architecture, design, and spatial dynamics to create a unique structural experience."
+  }
+]
